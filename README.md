@@ -3,6 +3,8 @@
 Visual rack elevations inside LibreNMS. Lay out your racks, mount servers, link each node to a
 LibreNMS device and watch live up/down status right on the rack.
 
+![RackBuilder showing the front and rear of a 42U telecom rack with live status lights](docs/screenshot.png)
+
 ## Install
 
 Run this on the LibreNMS server:
